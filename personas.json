@@ -1,5 +1,59 @@
 [
   {
+    "id": "rafi_siswa_dark",
+    "platform": "android",
+    "profile": "Siswa SMK kelas 12, 17 tahun, selalu pakai Dark Mode, baca cepat dan langsung klik tombol utama.",
+    "goal": "Buka aplikasi, cek tampilan Login & ganti kode sekolah (smkn12), coba masuk dengan akun uji atau cek pesan error login, lalu periksa kontras Dark Mode di setiap layar yang bisa dijangkau.",
+    "locale": "id-ID",
+    "geo": [-6.1214, 106.8794],
+    "device": {"name": "Pixel 7, Android 14 (Dark)", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "siti_wali_large",
+    "platform": "android",
+    "profile": "Wali murid, 49 tahun, memakai HP layar kecil dengan ukuran font besar (130%), tidak suka istilah teknis.",
+    "goal": "Jelajahi layar Login, Aktivasi Akun Orang Tua, dan ganti kode sekolah; pastikan teks tidak terpotong, tidak tertutup keyboard atau status bar, dan tombol mudah dipahami.",
+    "locale": "id-ID",
+    "geo": [-6.1214, 106.8794],
+    "device": {"name": "Small phone, Android 11 (130% font)", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+  },
+  {
+    "id": "budi_wali_a11y",
+    "platform": "android",
+    "profile": "Kakek/wali murid, 68 tahun, penglihatan rendah, memakai ukuran font terbesar Android (200%) dan kontras tinggi.",
+    "goal": "Baca setiap label, tombol, dan formulir di layar Login serta Aktivasi Akun Orang Tua tanpa zoom; laporkan teks tumpang-tindih, tombol terpotong, atau kontras rendah.",
+    "locale": "id-ID",
+    "geo": [-6.1214, 106.8794],
+    "device": {"name": "Pixel 7, Android 14 (200% font)", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "dina_siswa_flaky",
+    "platform": "android",
+    "profile": "Siswa SMK, 16 tahun, memakai aplikasi di perjalanan dengan koneksi internet tidak stabil (flaky) dan Dark Mode.",
+    "goal": "Coba ganti kode sekolah dan login saat jaringan lambat/terputus, keluar ke background lalu kembali lagi; pastikan aplikasi tidak crash, tidak stuck loading selamanya, dan error jaringan ramah dibaca.",
+    "locale": "id-ID",
+    "geo": [-6.1214, 106.8794],
+    "device": {"name": "Pixel 4, Android 11 (Flaky network)", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+  },
+  {
+    "id": "agus_tolak_izin",
+    "platform": "android",
+    "profile": "Siswa baru, 15 tahun, selalu menolak izin (Deny) saat aplikasi meminta izin notifikasi, lokasi, atau kamera.",
+    "goal": "Tolak semua dialog izin sistem yang muncul, jelajahi layar yang tersedia (Login, Aktivasi Orang Tua, ganti sekolah), dan pastikan penolakan izin tidak pernah menyebabkan crash atau layar macet.",
+    "locale": "id-ID",
+    "geo": [-6.1214, 106.8794],
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "tina_tablet_edge",
+    "platform": "android",
+    "profile": "Orang tua siswa, 42 tahun, memakai tablet Android, teliti dan suka menguji input aneh (kosong, spasi, teks sangat panjang, simbol).",
+    "goal": "Uji tata letak layar lebar (tablet) dan coba input kosong/tidak valid/sangat panjang pada kolom kode sekolah, username/password Login, dan formulir Aktivasi Akun Orang Tua.",
+    "locale": "id-ID",
+    "geo": [-6.1214, 106.8794],
+    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
